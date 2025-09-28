@@ -4,24 +4,16 @@ This repository contains my assignment codes and experiments for the **Machine L
 
 ## 📂 Repository Structure
 
-* `Assignment1/` – Introduction to ML concepts and basic wireless signal datasets
-* `Assignment2/` – Wireless channel modeling using GANs
-* `Assignment3/` – Spectrum anomaly detection & security
-* `Assignment4/` – Signal denoising & restoration
-* `FinalProject/` – (If applicable) Comprehensive case study
+* `Assignment1/` – Shallow Neural Networks
+* `Assignment2/` – Deep Neural Networks
+* `Assignment3/` – Loss Functions
+* `Assignment4/` – Convolutional Neural Network (CNN)
+* `Assignment5/` – Generative Adversarial Networks (GAN)
 
 ## 🛠️ Technologies Used
 
-* Python 3.x
+* Python
 * NumPy, SciPy, Matplotlib
-* PyTorch / TensorFlow
-* Jupyter Notebook
-
-## 🚀 Highlights
-
-* Implemented **GAN-based channel modeling** to simulate realistic fading environments
-* Applied **anomaly detection models** for spectrum security
-* Designed **signal denoising frameworks** using adversarial training
 
 ## 📖 Notes
 
